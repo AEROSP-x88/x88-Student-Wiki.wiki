@@ -1,5 +1,8 @@
 **Systems Engineering basics** are covered in 388 Fall lectures 1R, 2L, 2R, 3L, and 3R.
 
+**Common Systems Engineering issues x88 teams face include:**
+* **Lack of system architecture updates** - Over the course of the academic year, teams may fail to continuously revise their system architecture models, causing loss of interface definitions and requirement traceability. This can lead to overlooked interfaces and critical errors discovered late in the design cycle.
+
 **Potentially helpful Systems Engineering contacts outside of x88 include:**
 * **Professor Gokcin Cinar** (cinar@umich.edu), Previous instructor in x88, UM Aero Dept
 * **Professor Robert Bordley** (rbordley@umich.edu), Director of Systems Engineering and Design Program, UM IOE Dept
