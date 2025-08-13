@@ -1,15 +1,15 @@
 **Electrical Engineering (EE) basics** are covered in 388 Fall lecture 9R and 10L.
 
-**Common EE issues x88 teams face:**
+### Common EE issues x88 teams face:
 * **Insufficient Power System Testing** - Teams often procure and verify early on in the design cycle that a power system can provide power. Teams often then assume spec sheet performance will hold true in practice and fail to validate sustained performance under load. This can mask capacity, stability, or heat issues until they appear in the final integrated testing phases of the project.
 
-**Potentially helpful campus EE resources / contacts outside of x88:**
+### Potentially helpful campus EE resources / contacts outside of x88:
 * **Michigan Embedded Systems Hub (MESH) Lab** [Homepage](https://www.eecs.umich.edu/hub/lessons.html), Lab located in EECS that offers Solder / PCB Design classes to anyone, associated equipment, and 24 hour Lab access after passing intro class.
 
-**Industry-relevant EE tools not covered extensively in x88:**
+### Industry-relevant EE tools not covered extensively in x88:
 * **Altium Designer** - Altium is a PCB design suite used for schematic capture, PCB layout, 3D modeling, and manufacturing documentation. Used at most companies. Altium does offer free student training courses to gain experience. Further overview can be found [here](https://www.altium.com/altium-designer).
 * **Cadence OrCAD/Allegro** - Cadence is an another PCB design suite that offers similar functionality to Altium. Used less in industry but still prevalent. Further overview can be found [here](https://www.cadence.com/en_US/home/tools/pcb-design-and-analysis.html).
 
-**Common interview questions for EE related internships:**
+### Common interview questions for EE related internships:
 * What factors do you consider when selecting components for a power supply design?
 * How would you test and verify that a communication interface (e.g., I²C, SPI, UART) is working correctly?
