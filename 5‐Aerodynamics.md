@@ -1,4 +1,4 @@
-**Aerodynamics basics** are covered NOT covered in x88, however CFD analysis tools are touched upon in 388 Fall Lecture 12L.
+**Aerodynamics basics** are covered **NOT** covered in x88, however CFD analysis tools are touched upon in 388 Fall Lecture 12L.
 
 ### Common Aerodynamics issues x88 teams face:
 * **CFD Model Overcomplexity** - Previous teams have begun CFD analysis by attempting to perfectly model their entire system at full fidelity. This often leads to long simulation times, convergence issues, and unnecessary complexity before core flow behaviors are understood. A better approach is to start with a simplified model (partial geometry or 2D sections) to validate methods and gain initial insights, then incrementally add complexity as needed.
