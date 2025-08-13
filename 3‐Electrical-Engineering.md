@@ -5,6 +5,7 @@
 
 ### Potentially helpful campus EE resources / contacts outside of x88:
 * **Michigan Embedded Systems Hub (MESH) Lab** [Homepage](https://www.eecs.umich.edu/hub/lessons.html), Lab located in EECS that offers Solder / PCB Design classes to anyone, associated equipment, and 24 hour Lab access after passing intro class.
+* **Professor Venkat Viswanathan** (venkvis@umich.edu), Energy storage and ML specialist, UM Aero Dept
 
 ### Industry-relevant EE tools not covered extensively in x88:
 * **Altium Designer** - Altium is a PCB design suite used for schematic capture, PCB layout, 3D modeling, and manufacturing documentation. Used at most companies. Altium does offer free student training courses to gain experience. Further overview can be found [here](https://www.altium.com/altium-designer).
