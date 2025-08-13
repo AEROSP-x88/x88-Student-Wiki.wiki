@@ -13,4 +13,4 @@
 
 ### Common internship interview questions related to EE:
 * What factors do you consider when selecting components for a power supply design?
-* How would you test and verify that a communication interface (e.g., I²C, SPI, UART) is working correctly?
+* How would you test and verify that a communication interface (I²C, SPI, UART) is working correctly?
