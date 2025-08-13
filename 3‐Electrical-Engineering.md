@@ -10,6 +10,6 @@
 * **Altium Designer** - Altium is a PCB design suite used for schematic capture, PCB layout, 3D modeling, and manufacturing documentation. Used at most companies. Altium does offer free student training courses to gain experience. Further overview can be found [here](https://www.altium.com/altium-designer).
 * **Cadence OrCAD/Allegro** - Cadence is an another PCB design suite that offers similar functionality to Altium. Used less in industry but still prevalent. Further overview can be found [here](https://www.cadence.com/en_US/home/tools/pcb-design-and-analysis.html).
 
-### Common interview questions for EE related internships:
+### Common internship interview questions related to EE:
 * What factors do you consider when selecting components for a power supply design?
 * How would you test and verify that a communication interface (e.g., I²C, SPI, UART) is working correctly?
