@@ -6,7 +6,7 @@ Use the navigation sidebar to explore different topics including tips for succes
 
 If you would like to contribute, this [Google Form](https://forms.gle/ARDa83hn7VD4iWDh8) makes it easy! Remember, no contribution is too small!!!
 
-What Happens After You Submit
+What Happens After You Submit:
 - The instructor team reviews your submission.
 - If approved, it will be formatted (if needed) and uploaded to the repository.
 - You will be credited if requested as the contributor.
