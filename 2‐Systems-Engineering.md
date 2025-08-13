@@ -11,6 +11,6 @@
 ### Industry-relevant SE tools not covered extensively in x88:
 * **Dynamic Object-Oriented Requirements System (DOORS)** - DOORS is an IBM software tool used to capture, trace, analyze, and manage system requirements throughout a project’s lifecycle, ensuring alignment between stakeholder needs and system design. Used at Northrop Grumman, Blue Origin, and others. Further overview can be found [here](https://www.ibm.com/docs/en/engineering-lifecycle-management-suite/doors/9.7.0?topic=overview-doors).
 
-### Common interview questions for SE related internships:
+### Common internship interview questions related to SE:
 * If two subsystems are in conflict, how would you resolve the issue?
 * How would you conduct a trade study between multiple design options?
