@@ -8,6 +8,7 @@
 * **Professor Daniel Inman** daninman@umich.edu, Aerospace Structures Expert, UM Aero Dept 
 * **SPRL Vibration Testing Table** Located in Space Physics Research Laboratory in ClaSP dept, has been used by x88 teams in the past
 * **STF Pressure & Thermal Chambers** Located on 2nd floor of FXB in Shared Test Facility lab, has been used by x88 teams in the past
+* **Professor Karthik Duraisamy** kdur@umich.edu, Computational Methods Expert, UM Aero Dept 
 
 ### Industry-relevant Structural Engineering tools not covered extensively in x88:
 * **Abaqus** - Abacus is a commercial FEA suite used for detailed nonlinear structural simulations, composite modeling, and thermal–mechanical coupling. Further overview can be found [here](https://www.3ds.com/products/simulia/abaqus).)
