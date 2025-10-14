@@ -7,9 +7,9 @@ Use the navigation sidebar to explore different topics including tips for succes
 If you would like to contribute, this [Google Form](https://forms.gle/f1TY3a64sRe4wtEk8) makes it easy! Remember, no contribution is too small!!!
 
 What Happens After You Submit:
-- The instructor team reviews your submission.
-- If approved, it will be formatted (if needed) and uploaded to the repository.
-- You will be credited if requested as the contributor.
+- The instructor team reviews your submission
+- If approved, it will be formatted (if needed) and uploaded to the repository
+- You will be credited if requested as the contributor!
 
 **If you have questions, suggestions, or need additional help, please reach out to x88-staff@umich.edu.**
 
