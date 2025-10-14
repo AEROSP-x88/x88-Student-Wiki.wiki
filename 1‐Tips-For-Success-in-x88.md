@@ -5,3 +5,5 @@ This is a list of tips for success in x88 and beyond from current/past students,
 * **Don't face roadblocks alone!** There will be be many times in your x88 experience (and your engineering career as a whole) when you face a challenge you can't seem to overcome. You may have an instinct to dig your heels in and tackle the problem by yourself, but seeking support from your peers, team leads, or instructional staff may be a more fruitful and efficient option! In x88, any success is shared success!
 
 * **x88 is what you make it!** This course is your chance to make meaningful contributions towards an industry-relevant project. Consistent effort in lectures, labs, and team meetings will pay off in both academic and professional development. Without that commitment, the experience can become overwhelming and unproductive. Treat x88 as a launchpad to accelerate your career growth!
+
+![53815689294_d9a0f0569d_c](https://github.com/user-attachments/assets/7c1c7cf7-8416-4c0c-b84a-b4f1aee26cd8)
