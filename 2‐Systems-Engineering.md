@@ -20,3 +20,5 @@
 * **Advice:** When discussing a conflict or challenge, focus on any SE processes you used to reach a solution (ex. trade studies, risk analysis, interface control, etc.), not just the final result.
 * **Interview Question:** If two subsystems are in conflict, how would you resolve the issue?
 * **Interview Question:** How would you conduct a trade study between multiple design options?
+* **Interview Question:** Walk me through the process of writing a good requirement. What makes a requirement "good?"
+* **Interview Question:** Describe a time you had to manage a change to a system after the design was mostly complete. How did you assess the impact?
