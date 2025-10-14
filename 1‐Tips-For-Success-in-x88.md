@@ -6,4 +6,6 @@ This is a list of tips for success in x88 and beyond from current/past students,
 
 * **x88 is what you make it!** This course is your chance to make meaningful contributions towards an industry-relevant project. Consistent effort in lectures, labs, and team meetings will pay off in both academic and professional development. Without that commitment, the experience can become overwhelming and unproductive. Treat x88 as a launchpad to accelerate your career growth!
 
-![53815689294_d9a0f0569d_c](https://github.com/user-attachments/assets/7c1c7cf7-8416-4c0c-b84a-b4f1aee26cd8)
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/4c0c7a75-1336-4333-9a05-fb75607f866f" width="400"/>
+</div>
