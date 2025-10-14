@@ -22,3 +22,8 @@
 * **Interview Question:** How would you conduct a trade study between multiple design options?
 * **Interview Question:** Walk me through the process of writing a good requirement. What makes a requirement "good?"
 * **Interview Question:** Describe a time you had to manage a change to a system after the design was mostly complete. How did you assess the impact?
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/4e679b29-cecd-49d9-a5d0-884513b9ef2b" width="400"/>
+</div>
+
