@@ -16,6 +16,7 @@
 * **Femap** - Femap is an advanced FEA pre- and post-processor that works with solvers like NX Nastran for structural analysis, including vibration and fatigue studies. Further overview can be found [here](https://plm.sw.siemens.com/en-US/simcenter/mechanical-simulation/femap/).)
 
 ### Common internship interview questions related to Structural Engineering:
+* **Advice:** Know your first principles! (Free-Body diagrams, Beam theory, stress/strain, etc.)
 * **Interview Question:** Given a beam with a fixed support on one end and a point load at the other, how would you calculate the maximum bending stress and deflection?
 * **Interview Question:** How do you determine the fatigue life of a component subjected to cyclic loading? What factors can accelerate fatigue failure?
 * **Interview Question:** Can you explain the differences in failure modes between a structure loaded in tension versus compression, and give an example where each case is critical?
