@@ -18,10 +18,10 @@
 * **Advice:** Don't worry about being expected to be proficient in all different systems engineering software, once you know one software you have a solid base for quickly picking up the others!
 * **Advice:** Be ready to talk through the Systems Engineering V-Model and be able to relate your past project experiences (design, build, testing) to the phases of that model.
 * **Advice:** When discussing a conflict or challenge, focus on any SE processes you used to reach a solution (ex. trade studies, risk analysis, interface control, etc.), not just the final result.
-* **Interview Question:** If two subsystems are in conflict, how would you resolve the issue?
-* **Interview Question:** How would you conduct a trade study between multiple design options?
-* **Interview Question:** Walk me through the process of writing a good requirement. What makes a requirement "good?"
-* **Interview Question:** Describe a time you had to manage a change to a system after the design was mostly complete. How did you assess the impact?
+* **Sample Interview Question:** If two subsystems are in conflict, how would you resolve the issue?
+* **Sample Interview Question:** How would you conduct a trade study between multiple design options?
+* **Sample Interview Question:** Walk me through the process of writing a good requirement. What makes a requirement "good?"
+* **Sample Interview Question:** Describe a time you had to manage a change to a system after the design was mostly complete. How did you assess the impact?
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/4e679b29-cecd-49d9-a5d0-884513b9ef2b" width="400"/>
