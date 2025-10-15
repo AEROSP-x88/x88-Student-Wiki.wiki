@@ -11,6 +11,7 @@
 
 ### Industry-relevant Software & Controls Engineering tools not covered extensively in x88:
 * **ROS (Robot Operating System)** - ROS is a flexible framework for writing autonomous software, providing tools and libraries for heterogeneous hardware and system architecture, used extensively in robotics and autonomous vehicle development. Further overview can be found [here](https://www.ros.org).
+* **Laboratory Virtual Instrument Engineering Workbench (LabVIEW)** -  LabVIEW is a system-design platform and development environment, primarily used for data acquisition, instrument control, and some industrial automation. It uses a graphical programming language to create measurement and control systems, making it widely used for test benches and hardware validation. Further overview can be found [here](https://www.ni.com/en-us/shop/labview.html).
 
 ### Common internship interview advice and questions related to Software & Controls Engineering:
 * **Advice (Software):** LeetCode practice
