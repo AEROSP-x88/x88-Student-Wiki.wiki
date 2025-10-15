@@ -15,7 +15,7 @@
 * **Abaqus** - Abacus is a commercial FEA suite used for detailed nonlinear structural simulations, composite modeling, and thermal–mechanical coupling. Further overview can be found [here](https://www.3ds.com/products/simulia/abaqus).)
 * **Femap** - Femap is an advanced FEA pre- and post-processor that works with solvers like NX Nastran for structural analysis, including vibration and fatigue studies. Further overview can be found [here](https://plm.sw.siemens.com/en-US/simcenter/mechanical-simulation/femap/).)
 
-### Common internship interview questions related to Structural Engineering:
+### Common internship interview advice and questions related to Structural Engineering:
 * **Advice:** Know your first principles! (Free-Body diagrams, Beam theory, stress/strain, etc.)
 * **Sample Interview Question:** Given a beam with a fixed support on one end and a point load at the other, how would you calculate the maximum bending stress and deflection?
 * **Sample Interview Question:** How do you determine the fatigue life of a component subjected to cyclic loading? What factors can accelerate fatigue failure?
