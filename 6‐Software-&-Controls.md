@@ -17,4 +17,6 @@
 * **Interview Question (Controls):** Explain the difference between **open-loop** and **closed-loop control**. When is open-loop control acceptable, and what are its limitations?
 * **Interview Question (Controls):** Can you walk me through how a PID controller works?
 
-
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/ee6b4340-e462-44b8-9c5f-560988b0cd59" width="400"/>
+</div>
