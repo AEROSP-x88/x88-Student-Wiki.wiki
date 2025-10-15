@@ -18,3 +18,7 @@
 * **Interview Question:** What factors do you consider when selecting components for a power supply design?
 * **Interview Question:** Explain the concept of a Ground Plane in PCB design and why it is critical for managing noise.
 * **Interview Question:** Describe your process for debugging an integrated hardware/software system when you don't know if the fault lies in the firmware or the electronics.
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/94e79ed8-f878-413f-a03a-6268c0bf7ead" width="400"/>
+</div>
