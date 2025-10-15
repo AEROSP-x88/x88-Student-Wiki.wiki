@@ -3,7 +3,7 @@
 ### Common Structural Engineering issues x88 teams face:
 * **Insufficient Edge Case Analysis** - Teams often validate structural performance only under expected loads, overlooking off-nominal or extreme-case conditions. Missing these cases early on can lead to redesigns late in the project or system failure during launch.
 * **Poor Critical System Access** - Teams can sometimes finalize structural layouts without ensuring that critical avionics, payload, or power components remain accessible for integration, troubleshooting, or repair. This has caused delays for x88 teams as partial disassembly is required during testing or operations.
-* **DFM (Design for Manufacturing)** - When performing trade studies for structural materials, take into account manufacturability of the material. Teams in the past have selected great load bearing materials but did not take into account that they cannot be easily bended (i.e. sheared). This caused major time delays late in the project. 
+* **DFM (Design for Manufacturing)** - When performing trade studies for structural materials, take into account manufacturability of the material. Teams in the past have selected great load bearing materials but did not take into account that they cannot be easily bended (i.e. sheared). This caused major time delays late in the project. _(From: Ryan Landini x88 '24-'25)_
 
 ### Potentially helpful campus Structural Engineering resources / contacts outside of x88:
 * **Professor Daniel Inman** daninman@umich.edu, Aerospace Structures Expert, UM Aero Dept 
