@@ -1,4 +1,4 @@
-* **Cameo Collaboration/Team Servers Walkthrough and Steps:**
+* **(F25) Cameo Collaboration/Team Servers Walkthrough and Steps:**
     1. Go to **Collaborate** in Cameo
     2. Log in with your usual CAEN username and password / UMich login credentials
     3. Enter the Server Name: `caen-twc01.engin.umich.edu`
