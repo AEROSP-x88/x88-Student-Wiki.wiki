@@ -3,6 +3,7 @@
 ### Common EE issues x88 teams face:
 * **Insufficient Power System Testing** - Teams often procure and verify early on in the design cycle that a power system can provide power. Teams often then assume spec sheet performance will hold true in practice and fail to validate sustained performance under load. This can mask capacity, stability, or heat issues until they appear in the final integrated testing phases of the project.
 * **Lack of Noise/EMI Management** - Teams have previously struggle to address Electromagnetic Interference (EMI), improper grounding schemes, and signal integrity issues (like crosstalk) in PCB layout and wiring. This led teams to experience intermittent, random, and hard-to-diagnose functional errors during integrated testing.
+* **Miscalculations of Procurement Lead Time and Cost** - Teams have previously underestimated the lead time for COTS or custom manufactured components (ex PCBs from fab houses like JLCPCB or PCBWAY). Teams have also struggled to account for external factors like international shipping delays, tariffs, or customs logistics.
 
 ### Potentially helpful campus EE resources / contacts outside of x88:
 * **Michigan Embedded Systems Hub (MESH) Lab** [Homepage](https://www.eecs.umich.edu/hub/lessons.html), Lab located in EECS that offers Solder / PCB Design classes to anyone, associated equipment, and 24 hour Lab access after passing intro class.
@@ -13,5 +14,7 @@
 * **Cadence OrCAD/Allegro** - Cadence is an another PCB design suite that offers similar functionality to Altium. Used less in industry but still prevalent. Further overview can be found [here](https://www.cadence.com/en_US/home/tools/pcb-design-and-analysis.html).
 
 ### Common internship interview questions related to EE:
-* What factors do you consider when selecting components for a power supply design?
-* How would you test and verify that a communication interface (I²C, SPI, UART) is working correctly?
+* **Interview Question:** How would you test and verify that a communication interface (I²C, SPI, UART) is working correctly?
+* **Interview Question:** What factors do you consider when selecting components for a power supply design?
+* **Interview Question:** Explain the concept of a Ground Plane in PCB design and why it is critical for managing noise.
+* **Interview Question:** Describe your process for debugging an integrated hardware/software system when you don't know if the fault lies in the firmware or the electronics.
