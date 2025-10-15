@@ -14,9 +14,9 @@
 
 ### Common internship interview questions related to Aerodynamics:
 * **Advice:** Know your first principles! (Navier-Stokes Equations, Laws of Thermodynamics, etc.)
-* **Interview Question:** What’s the difference between laminar and turbulent boundary layers, and why does it matter for drag prediction?
-* **Interview Question:** How does a golf ball having dimples reduce drag?
-* **Interview Question:** Can you explain the concept of the Center of Pressure and Center of Gravity and their critical relationship in ensuring static stability for a flying vehicle?
+* **Sample Interview Question:** What’s the difference between laminar and turbulent boundary layers, and why does it matter for drag prediction?
+* **Sample Interview Question:** How does a golf ball having dimples reduce drag?
+* **Sample Interview Question:** Can you explain the concept of the Center of Pressure and Center of Gravity and their critical relationship in ensuring static stability for a flying vehicle?
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/b82bdcbd-c44f-4835-bc65-52fc86a69765" width="400"/>
