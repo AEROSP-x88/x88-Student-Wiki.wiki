@@ -22,3 +22,7 @@
 * **Interview Question:** Can you explain the differences in failure modes between a structure loaded in tension versus compression, and give an example where each case is critical?
 * **Interview Question:** What is the primary difference between a **statically determinate** and a **statically indeterminate** structure, and why does this matter to an analyst?
 * **Interview Question:** Walk me through the steps you would take to simplify a complex, real-world structural problem into a solvable Finite Element Analysis (FEA) model.
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/f311bb3e-028e-436f-a104-1487fff9b26e" width="400"/>
+</div>
