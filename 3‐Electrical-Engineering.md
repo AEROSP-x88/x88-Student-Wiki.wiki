@@ -2,6 +2,7 @@
 
 ### Common EE issues x88 teams face:
 * **Insufficient Power System Testing** - Teams often procure and verify early on in the design cycle that a power system can provide power. Teams often then assume spec sheet performance will hold true in practice and fail to validate sustained performance under load. This can mask capacity, stability, or heat issues until they appear in the final integrated testing phases of the project.
+* **Lack of Noise/EMI Management** - Teams have previously struggle to address Electromagnetic Interference (EMI), improper grounding schemes, and signal integrity issues (like crosstalk) in PCB layout and wiring. This led teams to experience intermittent, random, and hard-to-diagnose functional errors during integrated testing.
 
 ### Potentially helpful campus EE resources / contacts outside of x88:
 * **Michigan Embedded Systems Hub (MESH) Lab** [Homepage](https://www.eecs.umich.edu/hub/lessons.html), Lab located in EECS that offers Solder / PCB Design classes to anyone, associated equipment, and 24 hour Lab access after passing intro class.
