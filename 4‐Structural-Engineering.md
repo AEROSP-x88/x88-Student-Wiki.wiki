@@ -12,8 +12,8 @@
 * **Professor Karthik Duraisamy** kdur@umich.edu, Computational Methods Expert, UM Aero Dept 
 
 ### Industry-relevant Structural Engineering tools not covered extensively in x88:
-* **Abaqus** - Abacus is a commercial FEA suite used for detailed nonlinear structural simulations, composite modeling, and thermal–mechanical coupling. Further overview can be found [here](https://www.3ds.com/products/simulia/abaqus).)
-* **Femap** - Femap is an advanced FEA pre- and post-processor that works with solvers like NX Nastran for structural analysis, including vibration and fatigue studies. Further overview can be found [here](https://plm.sw.siemens.com/en-US/simcenter/mechanical-simulation/femap/).)
+* **Abaqus** - Abacus is a commercial FEA suite used for detailed nonlinear structural simulations, composite modeling, and thermal–mechanical coupling. Further overview can be found [here](https://www.3ds.com/products/simulia/abaqus).
+* **Femap** - Femap is an advanced FEA pre- and post-processor that works with solvers like NX Nastran for structural analysis, including vibration and fatigue studies. Further overview can be found [here](https://plm.sw.siemens.com/en-US/simcenter/mechanical-simulation/femap/).
 
 ### Common internship interview advice and questions related to Structural Engineering:
 * **Advice:** Know your first principles! (Free-Body diagrams, Beam theory, stress/strain, etc.)
