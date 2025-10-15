@@ -1,8 +1,8 @@
 **Systems Engineering (SE) basics** are covered in 388 Fall lectures 1R, 2L, 2R, 3L, 3R and 4L. Students also have access to physical (in MBSE lab) and digital [(in x88 Google Drive)](https://drive.google.com/file/d/1LAc53TYodb0f820VUKG4wNWmu4le3FAr/view?usp=share_link) copies of the INCOSE Systems Engineering Handbook.
 
 ### Common SE issues x88 teams face:
-* **Lack of system architecture updates** - Over the course of the academic year, teams may fail to continuously revise their system architecture models, causing loss of interface definitions and requirement traceability. This can lead to overlooked interfaces and critical errors discovered late in the design cycle.
-* **Lack of robust verification and validation (V & V) plans** - Teams has previously entered their testing phase without clear, documented V&V plans and dedicated resources for testing against requirements. This leads to teams struggling to make up lost time as they try to prove the system works as intended or meets stakeholder needs.
+* **Lack of system architecture updates** - Over the course of the academic year, teams may fail to continuously revise their system architecture models, causing loss of interface definitions and requirement traceability. This has led Teams to overlook interfaces and/or have critical errors discovered late in the design cycle.
+* **Lack of robust verification and validation (V & V) plans** - Teams has previously entered their testing phase without clear, documented V&V plans and dedicated resources for testing against requirements. This has lead to teams struggling to make up lost time as they try to prove the system works as intended or meets stakeholder needs.
 
 ### Potentially helpful on-campus SE resources / contacts outside of x88:
 * **Professor Gokcin Cinar** (cinar@umich.edu), Previous instructor in x88, UM Aero Dept
