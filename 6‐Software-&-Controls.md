@@ -14,7 +14,7 @@
 
 ### Common internship interview questions related to Software/Controls:
 * **Advice (Software):** Leetcode practice
-* **Sample Interview Question (Controls):** Explain the difference between **open-loop** and **closed-loop control**. When is open-loop control acceptable, and what are its limitations?
+* **Sample Interview Question (Controls):** Can you explain the difference between open-loop and closed-loop control? When is open-loop control acceptable, and what are its limitations?
 * **Sample Interview Question (Controls):** Can you walk me through how a PID controller works?
 
 <div align="center">
