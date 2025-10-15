@@ -14,10 +14,10 @@
 * **Cadence OrCAD/Allegro** - Cadence is an another PCB design suite that offers similar functionality to Altium. Used less in industry but still prevalent. Further overview can be found [here](https://www.cadence.com/en_US/home/tools/pcb-design-and-analysis.html).
 
 ### Common internship interview questions related to EE:
-* **Interview Question:** How would you test and verify that a communication interface (I²C, SPI, UART) is working correctly?
-* **Interview Question:** What factors do you consider when selecting components for a power supply design?
-* **Interview Question:** Explain the concept of a Ground Plane in PCB design and why it is critical for managing noise.
-* **Interview Question:** Describe your process for debugging an integrated hardware/software system when you don't know if the fault lies in the firmware or the electronics.
+* **Sample Interview Question:** How would you test and verify that a communication interface (I²C, SPI, UART) is working correctly?
+* **Sample Interview Question:** What factors do you consider when selecting components for a power supply design?
+* **Sample Interview Question:** Explain the concept of a Ground Plane in PCB design and why it is critical for managing noise.
+* **Sample Interview Question:** Describe your process for debugging an integrated hardware/software system when you don't know if the fault lies in the firmware or the electronics.
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/94e79ed8-f878-413f-a03a-6268c0bf7ead" width="400"/>
