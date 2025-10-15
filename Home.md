@@ -2,6 +2,8 @@ Welcome to the homepage of the x88 Student Wiki! This wiki is intended for incom
 
 Use the navigation sidebar to explore different topics including tips for success and a variety of engineering disciplines. New pages and resources will be added over time so continue to use this wiki as a resource! 
 
+_Last Wiki Update: Oct 14, 2025_
+
 ## Contribution Guidelines
 
 If you would like to contribute, this [Google Form](https://forms.gle/f1TY3a64sRe4wtEk8) makes it easy! Remember, no contribution is too small!!!
