@@ -20,7 +20,7 @@
 * **Sample Interview Question:** Given a beam with a fixed support on one end and a point load at the other, how would you calculate the maximum bending stress and deflection?
 * **Sample Interview Question:** How do you determine the fatigue life of a component subjected to cyclic loading? What factors can accelerate fatigue failure?
 * **Sample Interview Question:** Can you explain the differences in failure modes between a structure loaded in tension versus compression, and give an example where each case is critical?
-* **Sample Interview Question:** What is the primary difference between a **statically determinate** and a **statically indeterminate** structure, and why does this matter to an analyst?
+* **Sample Interview Question:** What is the primary difference between a statically determinate and a statically indeterminate structure, and why does this matter to an analyst?
 * **Sample Interview Question:** Can you me through the steps you would take to simplify a complex, real-world structural problem into a solvable Finite Element Analysis (FEA) model?
 
 <div align="center">
