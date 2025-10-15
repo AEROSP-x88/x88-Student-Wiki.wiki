@@ -1,3 +1,5 @@
+This is a list of tips for lab & coursework!
+
 * **(F25) Cameo Collaboration/Team Servers Walkthrough and Steps:**
     1. Go to **Collaborate** in Cameo
     2. Log in with your usual CAEN username and password / UMich login credentials
