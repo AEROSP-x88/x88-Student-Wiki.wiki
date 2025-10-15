@@ -12,7 +12,7 @@
 ### Industry-relevant Aerodynamics tools not covered extensively in x88:
 * **OpenFOAM** - OpenFOAM is a free, open-source CFD software toolbox based in C++ that allows users to create custom numerical solvers and pre-processing/post-processing utilities. It is highly used in research and specialized applications. Further overview can be found [here](https://openfoam.org/).
 
-### Common internship interview questions related to Aerodynamics:
+### Common internship interview advice and questions related to Aerodynamics:
 * **Advice:** Know your first principles! (Navier-Stokes Equations, Laws of Thermodynamics, etc.)
 * **Sample Interview Question:** What’s the difference between laminar and turbulent boundary layers, and why does it matter for drag prediction?
 * **Sample Interview Question:** How does a golf ball having dimples reduce drag?
