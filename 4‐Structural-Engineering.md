@@ -24,5 +24,5 @@
 * **Interview Question:** Can you me through the steps you would take to simplify a complex, real-world structural problem into a solvable Finite Element Analysis (FEA) model?
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/f311bb3e-028e-436f-a104-1487fff9b26e" width="400"/>
+  <img src="https://github.com/user-attachments/assets/0a25c55b-90ff-47cf-81bf-ebe1d858d0cf" width="400"/>
 </div>
