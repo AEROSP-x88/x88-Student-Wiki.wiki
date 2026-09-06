@@ -14,7 +14,7 @@ For mechanical systems, it is useful to check overall **stresses and strains** o
 - **Computational Fluid Dynamics (CFD)**
 - **Radiative heat-transfer analysis**
 
-### [Electrical Systems](electrical/README.md)
+### [Electrical Systems](https://github.com/AEROSP-x88/x88-Student-Wiki/tree/main/electrical#readme)
 
 Similarly, for electrical systems, preliminary hand calculations can be used to verify that:
 
