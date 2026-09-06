@@ -6,7 +6,7 @@ Hand calculations are a valuable resource both in this class and as an engineer 
 
 These basic calculations can prevent significant losses of time and resources that might otherwise be devoted to a design decision that is fundamentally infeasible.
 
-### Mechanical Systems
+### Mechanical Systems(Mechanical/README.md)
 
 For mechanical systems, it is useful to check overall **stresses and strains** on a structure, as well as any **shock, vibration, or thermal loads** it may experience, before committing the time required to develop an in-depth CAD model and perform simulations such as:
 
@@ -14,7 +14,7 @@ For mechanical systems, it is useful to check overall **stresses and strains** o
 - **Computational Fluid Dynamics (CFD)**
 - **Radiative heat-transfer analysis**
 
-### Electrical Systems
+### [Electrical Systems](electrical/README.md)
 
 Similarly, for electrical systems, preliminary hand calculations can be used to verify that:
 
